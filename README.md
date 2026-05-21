@@ -167,37 +167,51 @@ Também foram realizados ajustes de:
 
 ## HOME — DESKTOP
 
-Inserir print da tela inicial desktop.
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/5a728f1d-e267-492d-8998-ac651e9d39c9" />
 
 ---
 
 ## RECRUTAMENTO — DESKTOP
 
-Inserir print da seção recrutamento desktop.
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/83e97f34-4fb9-4032-bd61-d0f48febb53b" />
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/f308e120-cda5-4490-af4d-c1ca63cce3fb" />
 
 ---
 
 ## ASSISTÊNCIA — DESKTOP
 
-Inserir print da seção assistência desktop.
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/6f6840af-56c5-4f26-96d0-503981b52868" />
 
 ---
 
 ## FORMULÁRIO FUNCIONANDO
 
-Inserir print do e-mail recebido pelo Webflow Forms.
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/6f360018-d7be-4f64-931b-192168fa77cf" />
+
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/2251db07-fb2f-4a15-8480-d1fb6b432bdb" />
+
+<img width="1428" height="783" alt="image" src="https://github.com/user-attachments/assets/0038d411-88ab-457e-a5a7-11d353e981ad" />
 
 ---
 
 ## RESPONSIVIDADE — TABLET
 
-Inserir print da versão tablet.
+<img width="934" height="968" alt="image" src="https://github.com/user-attachments/assets/b90210b4-8dbe-47f9-9319-c4015dc7298e" />
+<img width="970" height="966" alt="image" src="https://github.com/user-attachments/assets/37def971-f146-41af-b0e7-33901a44e67c" />
+<img width="970" height="975" alt="image" src="https://github.com/user-attachments/assets/9c36776b-235a-4feb-9216-bf8e251f4171" />
+<img width="968" height="979" alt="image" src="https://github.com/user-attachments/assets/559c9c9c-a46c-4b33-9dfb-8be94bebe3dd" />
+
 
 ---
 
 ## RESPONSIVIDADE — MOBILE
 
-Inserir print da versão mobile.
+<img width="975" height="968" alt="image" src="https://github.com/user-attachments/assets/f8b8be71-5409-4a5e-9954-32462e63437e" />
+<img width="1010" height="983" alt="image" src="https://github.com/user-attachments/assets/c02ae09a-acea-44eb-9c6e-bd06a0622438" />
+<img width="1011" height="983" alt="image" src="https://github.com/user-attachments/assets/b4cb3753-e819-46ff-925c-546e58eb2707" />
+<img width="1008" height="978" alt="image" src="https://github.com/user-attachments/assets/f58fe527-8923-4362-b844-9bc9b041a730" />
+<img width="1005" height="985" alt="image" src="https://github.com/user-attachments/assets/fc2e92d1-0101-4cd5-85cf-a128a35002b3" />
+
 
 ---
 
